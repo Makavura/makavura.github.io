@@ -140,6 +140,18 @@ export const CASE_STUDIES: CaseStudy[] = [
 
 export const LIVE_DEMOS: LiveDemo[] = [
   {
+    title: "Payment Methods — SaaS Multi-Channel Checkout",
+    description:
+      "React, TypeScript, Paystack, and TailwindCSS payment selection flow paired with Figma checkout UX designs for SaaS and cloud businesses.",
+    links: [
+      { label: "Live Demo", url: "https://makavura-payment-methods.web.app/" },
+      {
+        label: "Figma",
+        url: "https://www.figma.com/design/eLjV6xfVj25s7NpWCxbLO4/Payment-Methods?node-id=0-1&t=Vbibq9PDeCWhqaTJ-1",
+      },
+    ],
+  },
+  {
     title: "Authentication Portal — QA Specification Suite",
     description:
       "Test plan, test cases, resource analysis recommendations, execution logs, and severity-rated defect reports with reproduction steps.",

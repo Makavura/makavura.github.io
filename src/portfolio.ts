@@ -18,6 +18,9 @@ function escapeHtml(text: string): string {
 }
 
 function getInitialTheme(): boolean {
+  const param = new URLSearchParams(window.location.search).get("theme");
+  if (param === "dark") return true;
+  if (param === "light") return false;
   const saved = localStorage.getItem("theme");
   if (saved === "dark") return true;
   if (saved === "light") return false;
@@ -52,7 +55,7 @@ function mountShell(app: HTMLElement): void {
         <a href="/" class="px-4 font-semibold tracking-tight text-sm text-[#f4f4f4] no-underline truncate">
           <span class="font-normal text-[#c6c6c6]">Joel</span> Makavura
         </a>
-        <nav class="hidden sm:flex items-center h-full" aria-label="Primary navigation">
+        <nav class="hidden sm:flex items-center h-full font-mono-plex" aria-label="Primary navigation">
           <a href="#work" class="h-full px-4 flex items-center text-[#c6c6c6] hover:bg-[#353535] hover:text-white no-underline">Case Studies</a>
           <a href="#demos" class="h-full px-4 flex items-center text-[#c6c6c6] hover:bg-[#353535] hover:text-white no-underline">Artifacts</a>
           <a href="#experience" class="h-full px-4 flex items-center text-[#c6c6c6] hover:bg-[#353535] hover:text-white no-underline">Experience</a>
