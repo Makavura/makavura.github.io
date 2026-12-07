@@ -121,7 +121,20 @@ export const CASE_STUDIES: CaseStudy[] = [
     outcome:
       "Achieved 95% pre-development API test coverage, passed annual corporate audit walkthroughs, and improved production visibility with Sentry.",
     tags: ["OAuth 2.0", "Pytest", "Cypress", "Sentry", "Postman"],
-    links: [],
+    links: [
+      {
+        label: "Auth Portal Test Plan",
+        url: "https://docs.google.com/document/d/1RSSqlpzoz0G7ER75TOdGTV6VSYhb8Siou5dscR9U2O4/edit?usp=sharing",
+      },
+      {
+        label: "Defect Reports",
+        url: "https://docs.google.com/document/d/185N3J4-KiF8uXk6FdCdZDsGAb85qtGiZ1eLsnI9dD10/",
+      },
+      {
+        label: "GitHub PR #1",
+        url: "https://github.com/Makavura/jp-qa-test/pull/1",
+      },
+    ],
   },
 ];
 

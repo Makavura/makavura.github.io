@@ -318,18 +318,14 @@ function initPortfolio(): void {
     }
     if (outcome) outcome.textContent = study.outcome;
     if (links) {
-      if (study.links.length > 0) {
-        links.classList.remove("hidden");
-        links.innerHTML = study.links
-          .map(
-            (l) =>
-              `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="cds-link no-underline">${escapeHtml(l.label)} ↗</a>`,
-          )
-          .join("");
-      } else {
-        links.classList.add("hidden");
-        links.innerHTML = "";
-      }
+      links.innerHTML = study.links.length
+        ? study.links
+            .map(
+              (l) =>
+                `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="cds-link no-underline">${escapeHtml(l.label)} ↗</a>`,
+            )
+            .join("")
+        : `<span style="color: var(--cds-text-sec);">Private client architecture — walkthrough available upon request.</span>`;
     }
     modal.classList.remove("hidden");
   };
