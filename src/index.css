@@ -2,26 +2,108 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-@font-face {
-  font-family: "mononoki"; 
-  src: url("./../mononokiregular.ttf") format("truetype");
-  font-weight: normal; 
-  font-style: normal; 
+/* IBM Carbon Gray 10 (Light) & Gray 100 (Dark) Design Tokens */
+:root {
+  --cds-bg: #f4f4f4;
+  --cds-layer: #ffffff;
+  --cds-layer-hover: #e8e8e8;
+  --cds-text: #161616;
+  --cds-text-sec: #525252;
+  --cds-border: #e0e0e0;
+  --cds-border-strong: #8d8d8d;
+  --cds-blue: #0f62fe;
+  --cds-blue-hover: #0353e9;
+  --cds-tag-bg: #d0e2ff;
+  --cds-tag-fg: #0043ce;
 }
 
-.mononoki {
-    font-family: 'mononoki';
+.dark {
+  --cds-bg: #161616;
+  --cds-layer: #262626;
+  --cds-layer-hover: #353535;
+  --cds-text: #f4f4f4;
+  --cds-text-sec: #c6c6c6;
+  --cds-border: #393939;
+  --cds-border-strong: #6f6f6f;
+  --cds-blue: #4589ff;
+  --cds-blue-hover: #78a9ff;
+  --cds-tag-bg: #002d9c;
+  --cds-tag-fg: #a6c8ff;
 }
 
-.m-plus-code-latin {
-  font-family: "M PLUS Code Latin", monospace;
-  font-optical-sizing: auto;
-  font-style: normal;
-  font-variation-settings: "wdth" 100;
+html {
+  scroll-behavior: smooth;
 }
 
-.libre-barcode {
-  font-family: "Libre Barcode 128 Text", system-ui;
-  font-weight: 400;
-  font-style: normal;
+body {
+  background-color: var(--cds-bg);
+  color: var(--cds-text);
+  font-family: "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-plex {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.cds-shell {
+  background-color: #161616;
+  color: #f4f4f4;
+  border-bottom: 1px solid #393939;
+}
+
+.cds-layer {
+  background-color: var(--cds-layer);
+  color: var(--cds-text);
+  border: 1px solid var(--cds-border);
+}
+
+.cds-btn-primary {
+  background-color: #0f62fe;
+  color: #ffffff;
+  transition: background-color 150ms ease;
+}
+
+.cds-btn-primary:hover {
+  background-color: #0353e9;
+}
+
+.cds-btn-tertiary {
+  border: 1px solid var(--cds-blue);
+  color: var(--cds-blue);
+  background-color: transparent;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.cds-btn-tertiary:hover {
+  background-color: var(--cds-blue);
+  color: #ffffff;
+}
+
+.cds-link {
+  color: var(--cds-blue);
+}
+
+.cds-link:hover {
+  text-decoration: underline;
+}
+
+.cds-tag {
+  background-color: var(--cds-tag-bg);
+  color: var(--cds-tag-fg);
+}
+
+.cds-tab-active {
+  border-bottom: 2px solid var(--cds-blue);
+  color: var(--cds-text);
+}
+
+.cds-tab-inactive {
+  border-bottom: 2px solid transparent;
+  color: var(--cds-text-sec);
+}
+
+.cds-tab-inactive:hover {
+  color: var(--cds-text);
 }
